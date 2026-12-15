@@ -9,12 +9,12 @@ export const viewport: Viewport = {
 };
 
 export const metadata: Metadata = {
-  title: "Carlos Anaya Ruiz | Automatización, software y sitios web",
+  title: "Carlos Anaya Ruiz · Consultoría de software | Automatización, software y sitios web",
   description:
-    "Soy Carlos Anaya Ruiz — Automatización, software a la medida y sitios web para negocios en todo México. Solicita tu consulta gratuita y lleva tu presencia digital al siguiente nivel.",
+    "Soy Carlos Anaya Ruiz — Automatización, software a la medida y sitios web para empresas en cualquier país. Solicita tu consulta gratuita y lleva tu presencia digital al siguiente nivel.",
   keywords: [
     "Carlos Anaya Ruiz", "desarrollador web", "diseño web profesional",
-    "consultoría digital", "sitios web", "desarrollo frontend", "freelance developer",
+    "consultoría digital", "sitios web", "desarrollo frontend", "consultoría de software",
   ],
   authors: [{ name: "Carlos Anaya Ruiz", url: "https://carlosanayaruiz.com" }],
   creator: "Carlos Anaya Ruiz",
@@ -25,14 +25,14 @@ export const metadata: Metadata = {
     type: "website", locale: "es_MX",
     url: "https://links.carlosanayaruiz.com",
     siteName: "Carlos Anaya Ruiz — Links",
-    title: "Carlos Anaya Ruiz | Automatización, software y sitios web",
-    description: "Automatización, software a la medida y sitios web para negocios en todo México.",
+    title: "Carlos Anaya Ruiz · Consultoría de software | Automatización, software y sitios web",
+    description: "Automatización, software a la medida y sitios web para empresas en cualquier país.",
     images: [{ url: "/og-image.png", width: 1200, height: 630, alt: "Carlos Anaya Ruiz" }],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Carlos Anaya Ruiz | Desarrollador Web",
-    description: "Automatización, software a la medida y sitios web para negocios en todo México.",
+    title: "Carlos Anaya Ruiz · Consultoría de software",
+    description: "Automatización, software a la medida y sitios web para empresas en cualquier país.",
     creator: "@CarlosAnayaRuiz",
     images: ["/og-image.png"],
   },
@@ -64,7 +64,9 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
                 "https://www.linkedin.com/in/carlos-anaya-ruiz-732abb249",
                 "https://www.instagram.com/carlosanayadev/",
                 "https://x.com/CarlosAnayaRuiz",
-                "https://www.tiktok.com/@carlosanayaruiz",
+                "https://www.linkedin.com/company/carlos-anaya-ruiz",
+                "https://www.facebook.com/carlosanayasr",
+                "https://github.com/canaya2002",
                 "https://carlosanayaweb.com",
               ],
             }),

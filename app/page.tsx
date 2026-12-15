@@ -8,6 +8,24 @@ const Arrow = () => (
   </svg>
 );
 
+const LinkedInIcon = () => (
+  <svg viewBox="0 0 24 24" fill="currentColor">
+        <path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 0 1-2.063-2.065 2.064 2.064 0 1 1 2.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z" />
+      </svg>
+);
+
+const InstagramIcon = () => (
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round">
+    <rect x="2" y="2" width="20" height="20" rx="5" /><circle cx="12" cy="12" r="4" /><circle cx="17.5" cy="6.5" r="0.6" fill="currentColor" />
+  </svg>
+);
+
+const FacebookIcon = () => (
+  <svg viewBox="0 0 24 24" fill="currentColor">
+    <path d="M24 12.073C24 5.405 18.627 0 12 0S0 5.405 0 12.073C0 18.1 4.388 23.094 10.125 24v-8.437H7.078v-3.49h3.047v-2.66c0-3.025 1.792-4.697 4.533-4.697 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.93-1.956 1.885v2.284h3.328l-.532 3.49h-2.796V24C19.612 23.094 24 18.1 24 12.073z" />
+  </svg>
+);
+
 const links = [
   {
     href: "https://wa.me/525569201203?text=Hola%20Carlos%2C%20vengo%20de%20Instagram",
@@ -16,6 +34,16 @@ const links = [
     icon: (
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round">
         <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z" />
+      </svg>
+    ),
+  },
+  {
+    href: "https://www.carlosanayaruiz.com/?utm_source=instagram&utm_medium=bio",
+    label: "Primera versión gratis en 5 días hábiles",
+    variant: "sitio",
+    icon: (
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round">
+        <circle cx="12" cy="12" r="10" /><polyline points="12 6 12 12 16 14" />
       </svg>
     ),
   },
@@ -81,13 +109,31 @@ const links = [
   },
   {
     href: "https://www.linkedin.com/in/carlos-anaya-ruiz-732abb249/",
-    label: "LinkedIn",
+    label: "LinkedIn (perfil)",
     variant: "linkedin",
     icon: (
       <svg viewBox="0 0 24 24" fill="currentColor">
         <path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 0 1-2.063-2.065 2.064 2.064 0 1 1 2.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z" />
       </svg>
     ),
+  },
+  {
+    href: "https://www.linkedin.com/company/carlos-anaya-ruiz",
+    label: "LinkedIn · Consultoría de software",
+    variant: "linkedin-empresa",
+    icon: <LinkedInIcon />,
+  },
+  {
+    href: "https://www.instagram.com/carlosanayadev/",
+    label: "Instagram",
+    variant: "instagram",
+    icon: <InstagramIcon />,
+  },
+  {
+    href: "https://www.facebook.com/carlosanayasr",
+    label: "Facebook",
+    variant: "facebook",
+    icon: <FacebookIcon />,
   },
   {
     href: "https://x.com/CarlosAnayaRuiz",
@@ -110,22 +156,12 @@ const links = [
     ),
   },
   {
-    href: "https://github.com/carlosanayaruiz",
+    href: "https://github.com/canaya2002",
     label: "GitHub",
     variant: "github",
     icon: (
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round">
         <polyline points="16 18 22 12 16 6" /><polyline points="8 6 2 12 8 18" />
-      </svg>
-    ),
-  },
-  {
-    href: "https://www.tiktok.com/@carlosanayaruiz",
-    label: "TikTok",
-    variant: "tiktok",
-    icon: (
-      <svg viewBox="0 0 24 24" fill="currentColor">
-        <path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-2.88 2.5 2.89 2.89 0 0 1-2.89-2.89 2.89 2.89 0 0 1 2.89-2.89c.28 0 .54.04.79.1v-3.52a6.37 6.37 0 0 0-.79-.05A6.34 6.34 0 0 0 3.15 15a6.34 6.34 0 0 0 6.34 6.34 6.34 6.34 0 0 0 6.34-6.34V9.17a8.16 8.16 0 0 0 4.76 1.52v-3.4a4.85 4.85 0 0 1-1-.6z" />
       </svg>
     ),
   },
@@ -163,12 +199,12 @@ export default function Home() {
               width={150} height={150} priority quality={95}
             />
           </div>
-          <h1 className="profile__name">Carlos Anaya Ruiz</h1>
-          <p className="profile__tagline">Automatización, software a la medida y sitios web para negocios en todo México</p>
+          <h1 className="profile__name">Carlos Anaya Ruiz <span className="profile__brand">· Consultoría de software</span></h1>
+          <p className="profile__tagline">Automatización, software a la medida y sitios web para empresas en cualquier país</p>
           <hr className="profile__line" />
           <div className="badge">
             <span className="badge__dot" aria-hidden="true" />
-            <span className="badge__text">Disponible para proyectos</span>
+            <span className="badge__text">Primera versión sin costo en 5 días hábiles</span>
           </div>
         </header>
 
@@ -183,7 +219,7 @@ export default function Home() {
         </nav>
 
         <footer className="footer">
-          <p className="footer__text">&copy; 2026 <em>Carlos Anaya Ruiz</em></p>
+          <p className="footer__text">&copy; 2026 <em>Carlos Anaya Ruiz · Consultoría de software</em></p>
         </footer>
       </main>
     </>

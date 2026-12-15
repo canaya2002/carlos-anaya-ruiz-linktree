@@ -220,3 +220,14 @@ body { font-family: var(--font-body); background: var(--bg); color: var(--white)
 ::-webkit-scrollbar { width: 3px; }
 ::-webkit-scrollbar-track { background: transparent; }
 ::-webkit-scrollbar-thumb { background: rgba(201,168,76,0.12); border-radius: 100px; }
+
+/* ═══ MARCA CONSULTORÍA ═══ */
+.profile__name { text-wrap: balance; }
+.profile__brand {
+  display: block; margin-top: 0.45rem;
+  font-family: var(--font-body, inherit); font-size: 0.72rem; font-weight: 600;
+  letter-spacing: 0.22em; text-transform: uppercase; color: var(--gold);
+}
+.card--sitio .card__icon svg { color: var(--gold); }
+.card--linkedin-empresa .card__icon svg { color: #0a66c2; }
+.card--facebook .card__icon svg { color: #1877F2; }
